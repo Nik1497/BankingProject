@@ -3,6 +3,7 @@ package com.banking;
 import java.math.BigDecimal;
 import java.util.*;
 import java.util.function.Predicate;
+import java.util.stream.Collectors;
 
 public class StreamPractice {
      private Bank bank;
@@ -63,6 +64,12 @@ public class StreamPractice {
     public int calculateProduct(List<Integer> numbers){
         int product = numbers.stream().reduce(1, ( a,  b)-> a*b);
         return product;
+    }
+
+    public Map<AccountType, List<Account>> groupAccountsByType() {
+
+        Map<AccountType, List<Account>> list = bank.getAccounts().stream().collect(Collectors.groupingBy(account->account.getAccountType()));
+        return list;
     }
 
 

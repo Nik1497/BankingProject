@@ -98,7 +98,7 @@ public class StreamPracticeTest {
     public void calculateProductTest(){
        int product = stream.calculateProduct(List.of());
         System.out.println(product);
-        assertEquals(1,product );
+        assertEquals(11,product );
     }
 
 
