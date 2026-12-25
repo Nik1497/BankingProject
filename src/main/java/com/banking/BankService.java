@@ -1,7 +1,10 @@
 package com.banking;
 
+import org.springframework.stereotype.Service;
+
 import java.math.BigDecimal;
 
+@Service
 public class BankService implements BankingService {
 
    private Bank bank;
@@ -18,6 +21,10 @@ public class BankService implements BankingService {
 
         source.withdraw(amount);
         destination.deposit(amount);
+    }
+
+    public int getAccountCount(){
+        return bank.getAccounts().size();
     }
     
 }

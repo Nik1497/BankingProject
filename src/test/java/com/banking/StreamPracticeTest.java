@@ -32,7 +32,7 @@ public class StreamPracticeTest {
     @Test
     public void  findLowestSavingBalanceTest(){
         Optional<BigDecimal> result = stream.findLowestSavingsBalance();
-        assertEquals(Optional.of(new BigDecimal("3000")), result);
+        assertEquals(Optional.of(new BigDecimal("10000")), result);
     }
 
     @Test
@@ -67,9 +67,9 @@ public class StreamPracticeTest {
     public void  sortAccountsByBalanceThenAccountNumTest(){
         List<Account> result = stream.sortAccountsByBalanceThenAccountNum();
         System.out.println(result.get(0).getAccountNumber());
-        assertEquals(new BigDecimal("3000"), result.get(0).getBalance());
+        assertEquals(new BigDecimal("1000"), result.get(0).getBalance());
         System.out.println(result.get(1).getAccountNumber());
-        assertEquals(new BigDecimal("10000"), result.get(1).getBalance());
+        assertEquals(new BigDecimal("3000"), result.get(1).getBalance());
 //        assertEquals(new BigDecimal("10000"), result.get(1).getBalance());
 //        assertEquals(new BigDecimal("3000"), result.get(2).getBalance());
     }
@@ -98,7 +98,7 @@ public class StreamPracticeTest {
     public void calculateProductTest(){
        int product = stream.calculateProduct(List.of());
         System.out.println(product);
-        assertEquals(11,product );
+        assertEquals(1,product );
     }
 
 

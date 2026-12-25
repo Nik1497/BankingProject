@@ -1,13 +1,17 @@
 package com.banking;
 
+import org.springframework.stereotype.Component;
+
 import java.util.Collection;
 import java.util.HashMap;
 import java.util.Map;
 
+@Component
 public class Bank {
     private Map<String, Account> accounts;
 
     public Bank() {
+
         accounts = new HashMap<>();
     }
     //Keeping this  private because we do not want any other class to use this method
